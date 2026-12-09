@@ -13,6 +13,10 @@ rastreabilidade versão ↔ issues ↔ commit — está em
 
 ## [Unreleased]
 
+## [1.09.12.2026] - 2026-12-09
+
+Atualização da tela **Sobre o projeto** com os contatos e a foto profissional da equipe.
+
 ### Changed
 
 - **Sobre o projeto (KAN-22):** os e-mails de Diego Almeida, Gabriel Carrijo, Jefferson Henrique
